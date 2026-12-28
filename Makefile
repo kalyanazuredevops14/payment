@@ -8,6 +8,8 @@ run:
 
 docker-build:
 	docker build -t kaldevops14.azurecr.io/roboshop-payment:${GITHUB_SHA} .
+
+docker-push:
 	docker push kaldevops14.azurecr.io/roboshop-payment:${GITHUB_SHA}
 
 clean:
